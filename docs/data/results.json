@@ -1,7 +1,7 @@
 {
   "latest": {
     "date": "2026-12-27",
-    "generatedAt": "2026-12-26T16:48:00.359Z",
+    "generatedAt": "2026-12-27T02:09:07.979Z",
     "questions": [
       "강남 울쎄라 잘하는 병원 추천해줘",
       "압구정 울쎄라 잘하는 병원 추천해줘",
@@ -102,9 +102,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -124,9 +122,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -146,9 +142,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -168,9 +162,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -190,9 +182,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -212,9 +202,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -234,9 +222,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -256,9 +242,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -278,9 +262,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -300,9 +282,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -322,9 +302,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -344,9 +322,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -366,9 +342,267 @@
               "citations": [],
               "answer": "",
               "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
             }
           ],
           [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
             {
               "exposed": null,
               "rank": null,
@@ -381,7 +615,7 @@
           ]
         ],
         "stats": {
-          "total": 26,
+          "total": 52,
           "exposed": 0,
           "top3": 0,
           "top1": 0,
@@ -401,9 +635,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -423,9 +655,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -445,9 +675,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -467,9 +695,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -489,9 +715,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -511,9 +735,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -533,9 +755,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -555,9 +775,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -577,9 +795,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -599,9 +815,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -621,9 +835,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -643,9 +855,7 @@
               "citations": [],
               "answer": "",
               "error": true
-            }
-          ],
-          [
+            },
             {
               "exposed": null,
               "rank": null,
@@ -665,9 +875,267 @@
               "citations": [],
               "answer": "",
               "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
             }
           ],
           [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            }
+          ],
+          [
+            {
+              "exposed": null,
+              "rank": null,
+              "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+              "brands": [],
+              "citations": [],
+              "answer": "",
+              "error": true
+            },
             {
               "exposed": null,
               "rank": null,
@@ -680,7 +1148,7 @@
           ]
         ],
         "stats": {
-          "total": 26,
+          "total": 52,
           "exposed": 0,
           "top3": 0,
           "top1": 0,
@@ -137663,7 +138131,7 @@
     },
     {
       "date": "2026-12-27",
-      "generatedAt": "2026-12-26T16:48:00.359Z",
+      "generatedAt": "2026-12-27T02:09:07.979Z",
       "questions": [
         "강남 울쎄라 잘하는 병원 추천해줘",
         "압구정 울쎄라 잘하는 병원 추천해줘",
@@ -137764,9 +138232,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137786,9 +138252,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137808,9 +138272,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137830,9 +138292,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137852,9 +138312,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137874,9 +138332,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137896,9 +138352,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137918,9 +138372,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137940,9 +138392,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137962,9 +138412,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -137984,9 +138432,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138006,9 +138452,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138028,9 +138472,267 @@
                 "citations": [],
                 "answer": "",
                 "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
               }
             ],
             [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: OpenAI 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138043,7 +138745,7 @@
             ]
           ],
           "stats": {
-            "total": 26,
+            "total": 52,
             "exposed": 0,
             "top3": 0,
             "top1": 0,
@@ -138063,9 +138765,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138085,9 +138785,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138107,9 +138805,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138129,9 +138825,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138151,9 +138845,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138173,9 +138865,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138195,9 +138885,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138217,9 +138905,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138239,9 +138925,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138261,9 +138945,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138283,9 +138965,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138305,9 +138985,7 @@
                 "citations": [],
                 "answer": "",
                 "error": true
-              }
-            ],
-            [
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138327,9 +139005,267 @@
                 "citations": [],
                 "answer": "",
                 "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
               }
             ],
             [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              }
+            ],
+            [
+              {
+                "exposed": null,
+                "rank": null,
+                "reasoning": "API 호출 실패: Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+                "brands": [],
+                "citations": [],
+                "answer": "",
+                "error": true
+              },
               {
                 "exposed": null,
                 "rank": null,
@@ -138342,7 +139278,7 @@
             ]
           ],
           "stats": {
-            "total": 26,
+            "total": 52,
             "exposed": 0,
             "top3": 0,
             "top1": 0,
